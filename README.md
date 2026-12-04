@@ -30,19 +30,17 @@ A Phishing Awareness and Cybersecurity Simulation Platform.
 ### 2. FoodieHun App
 A food delivery website project.
 
+[View FoodieHun Project](https://github.com/jaingeetanjali1981-gif/FoodieHun_app)
+
 ### 3. Student Portfolio
 A personal student portfolio website.
 
+[View Student Portfolio](https://github.com/jaingeetanjali-gif/Student-Portfolio)
+
 ### 4. GitHub Profile Links
-A repository to organize my GitHub profile and useful project links.
+My GitHub profile and useful project links.
 
-## 📖 Currently Learning
-
-- Python Programming
-- Git and GitHub
-- Web Development
-- Cyber Security Fundamentals
-- API Development
+[View This Repository](https://github.com/jaingeetanjali1981-gif/GitHub_Profile_Links)
 
 ## 🎯 My Goals
 
